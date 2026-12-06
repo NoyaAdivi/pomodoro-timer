@@ -4,6 +4,8 @@
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">Its own design</a>:</b> a tomato garden: tomato red, leaf green and cream, a tomato clock that fills, a sprout that grows each round and tea for the break.<br>The top bar keeps one quiet <b>⚙️ Settings</b> menu (language, dark mode) and never shifts.</p>
+
 <p align="center">
   <a href="https://noyaadivi.github.io/pomodoro-timer/"><img src="https://img.shields.io/badge/Open_the_timer-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Open the timer"></a>
   <a href="app.js"><img src="https://img.shields.io/badge/Read_the_code-DAD5FF?style=for-the-badge&logo=javascript&logoColor=5548C8" alt="Read the code"></a>

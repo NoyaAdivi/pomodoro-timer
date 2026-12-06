@@ -1,0 +1,66 @@
+/* =====================================================================
+   Pomodoro Timer · "Tomato garden" design
+   Tomato red, leaf green and cream: a tomato clock whose ring fills and
+   whose hand sweeps, a sprout that grows each round and a cup of tea for
+   the break. The top bar keeps one quiet settings menu.
+   ===================================================================== */
+:root{
+  --sk-paper:#fffaf3; --sk-ink:#3d1f1a; --sk-line:#f3ddd2; --sk-soft:#fff0e8; --sk-accent:#c2412f; --sk-shadow:rgba(120,40,30,.12);
+  --sk-display:"Rubik Doodle Shadow","Rubik",system-ui,sans-serif; --sk-body:"Rubik",system-ui,sans-serif;
+  --pm-red:#ffb3a4; --pm-red-d:#c2412f; --pm-leaf:#c8eab4; --pm-leaf-d:#3d8a3a; --pm-cream:#fff1d6; --pm-pot:#f7c9a6;
+  --ink:#3d1f1a; --muted:#7c5a52; --track:rgba(194,65,47,.12); --bg1:#ffe2d8; --bg2:#e9f6df; --bg3:#fff3d6;
+  --a:#d9533f; --a2:#ff9f8a; --soft:#ffe5dc; --deep:#9e3324; --card:rgba(255,250,243,.92);
+}
+html[data-theme="dark"]{
+  --sk-paper:#2a1a17; --sk-ink:#ffeee8; --sk-line:#4b2e27; --sk-soft:#331f1b; --sk-accent:#ff9f8a;
+  --pm-red:#7a3329; --pm-red-d:#ffa594; --pm-leaf:#2b4a26; --pm-leaf-d:#b6e6a0; --pm-cream:#3e3020; --pm-pot:#5a3424;
+}
+body{ background:radial-gradient(900px 600px at 0 0,#ffe0d6 0,transparent 60%),radial-gradient(800px 600px at 100% 100%,#e4f5d8 0,transparent 60%),#fffaf3!important }
+html[data-theme="dark"] body{ background:radial-gradient(900px 600px at 0 0,#3a1a14 0,transparent 60%),radial-gradient(800px 600px at 100% 100%,#18301a 0,transparent 60%),#1a110f!important }
+.bg .blob,.bg .spark{ display:none!important }
+.hero-title,.brand-text b{ font-family:var(--sk-display)!important; font-weight:400!important }
+.hero-title .grad{ background:none!important; -webkit-text-fill-color:currentColor!important; color:var(--pm-red-d)!important }
+header.top{ position:sticky; top:0; z-index:50; background:var(--sk-paper)!important; border-bottom:1.5px solid var(--sk-line); backdrop-filter:none!important }
+.sk-hero .hero-badge{ display:none!important }
+.pm-arc{ animation:pm-arc 8s linear infinite } @keyframes pm-arc{ from{ stroke-dashoffset:277 } to{ stroke-dashoffset:0 } }
+.pm-hand{ transform-origin:190px 112px; animation:pm-hand 8s linear infinite } @keyframes pm-hand{ to{ transform:rotate(360deg) } }
+.pm-tomato{ transform-origin:190px 180px; animation:pm-wob 8s ease-in-out infinite } @keyframes pm-wob{ 0%,90%,100%{ transform:rotate(0) } 93%{ transform:rotate(-4deg) } 96%{ transform:rotate(4deg) } }
+.pm-steam path,.pm-cs{ animation:pm-steam 2.6s ease-in-out infinite } .pm-steam path:nth-child(2){ animation-delay:1.3s }
+@keyframes pm-steam{ 0%,100%{ opacity:.2; transform:translateY(4px) } 50%{ opacity:.9; transform:translateY(-4px) } }
+.pm-sprout{ transform-origin:322px 150px; animation:pm-grow 8s ease-out infinite } @keyframes pm-grow{ 0%{ transform:scale(.2) } 60%,100%{ transform:scale(1) } }
+/* cards: soft tomato-cream plates */
+.card{ background:var(--card)!important; border:2px solid var(--sk-line)!important; border-radius:30px!important; box-shadow:0 18px 30px -24px rgba(120,40,30,.45)!important }
+.card:hover,.icon-btn:hover,.preset:hover,.stab:hover,.tab:hover{ transform:none!important }
+.pills a{ background:var(--sk-paper)!important; border:1.5px solid var(--sk-line)!important; color:var(--sk-ink)!important }
+.brand-text b{ background:none!important; -webkit-text-fill-color:currentColor!important; color:var(--pm-red-d)!important }
+
+/* ---------- fonts: soft and round (Varela Round for titles, Rubik for text) ---------- */
+:root{ --sk-display:"Varela Round","Rubik",system-ui,sans-serif; --sk-body:"Rubik",system-ui,sans-serif; --gr-mono:"Rubik",system-ui,sans-serif; --lk-mono:"Rubik",system-ui,sans-serif;
+  --font:"Rubik",system-ui,sans-serif; --font-display:"Varela Round","Rubik",sans-serif; --font-ui:"Rubik",system-ui,sans-serif; --font-body:"Rubik",system-ui,sans-serif }
+body,button,input,select,textarea{ font-family:"Rubik",system-ui,sans-serif }
+h1,h2,h3,.brand,.brand span,.brand b,.brand-txt b,.brand-text b,.hero-title,.sk-scene text{ font-family:"Varela Round","Rubik",system-ui,sans-serif!important; font-weight:400!important; letter-spacing:0!important; font-style:normal!important }
+
+/* ---------- shared pieces of this design layer ---------- */
+.sk-scene{ position:relative; height:190px; margin:18px auto 4px; max-width:520px; pointer-events:none }
+.sk-scene svg{ width:100%; height:100%; display:block; overflow:visible }
+.sk-scene text{ font-family:var(--sk-display) }
+/* the top bar stays put: no hover jumps or sliding pieces in it */
+.sk-calm,.sk-calm *{ transition-property:background-color,color,border-color!important; transition-duration:.2s!important; animation:none!important }
+.sk-calm a:hover,.sk-calm button:hover{ transform:none!important }
+/* the settings menu */
+.sk-cfgw{ position:relative; display:inline-flex; flex:none }
+.sk-cfg{ display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 14px; border-radius:14px; border:1.5px solid var(--sk-line); background:var(--sk-paper); color:var(--sk-ink); font:600 .92rem var(--sk-body); cursor:pointer }
+.sk-cfg:hover{ background:var(--sk-soft) }
+.sk-cfg:focus-visible{ outline:3px solid var(--sk-accent); outline-offset:2px }
+@media (max-width:640px){ .sk-cfg-t{ display:none } .sk-cfg{ width:42px; padding:0; justify-content:center } }
+.sk-panel{ position:absolute; top:calc(100% + 8px); inset-inline-end:0; z-index:1000; min-width:220px; padding:8px; border-radius:18px; background:var(--sk-paper); border:1.5px solid var(--sk-line); box-shadow:0 22px 40px -18px rgba(40,30,60,.35) }
+.sk-panel[hidden]{ display:none }
+.sk-row{ display:flex; align-items:center; justify-content:space-between; gap:14px; padding:8px 10px; border-radius:12px; color:var(--sk-ink); font:600 .92rem var(--sk-body) }
+.sk-row:hover{ background:var(--sk-soft) }
+.sk-row > :not(.sk-l){ flex:none; transform:none!important }
+.sk-bgfx{ position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden }
+.sk-bgfx i{ position:absolute; font-style:normal; font-size:24px; opacity:.2; animation:sk-drift 46s linear infinite }
+.sk-bgfx i:nth-child(1){ top:16%; animation-delay:-6s } .sk-bgfx i:nth-child(2){ top:48%; animation-duration:58s; animation-delay:-30s; font-size:18px } .sk-bgfx i:nth-child(3){ top:78%; animation-duration:52s; animation-delay:-18s } .sk-bgfx i:nth-child(4){ top:32%; animation-duration:64s; animation-delay:-44s; font-size:16px }
+@keyframes sk-drift{ from{ left:104%; transform:translateY(0) rotate(0) } 50%{ transform:translateY(-40px) rotate(14deg) } to{ left:-6%; transform:translateY(0) rotate(0) } }
+@media (prefers-reduced-motion:reduce){ .sk-scene *,.sk-bgfx i{ animation:none!important } }
+html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }

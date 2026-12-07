@@ -64,3 +64,13 @@ h1,h2,h3,.brand,.brand span,.brand b,.brand-txt b,.brand-text b,.hero-title,.sk-
 @keyframes sk-drift{ from{ left:104%; transform:translateY(0) rotate(0) } 50%{ transform:translateY(-40px) rotate(14deg) } to{ left:-6%; transform:translateY(0) rotate(0) } }
 @media (prefers-reduced-motion:reduce){ .sk-scene *,.sk-bgfx i{ animation:none!important } }
 html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }
+
+/* small phones: keep the name and the buttons apart */
+@media (max-width:520px){
+  header.top{ gap:8px }
+  header.top .brand-text small{ display:none }
+  header.top .brand-text b{ font-size:1rem; white-space:nowrap }
+  header.top .top-actions{ gap:5px; flex:none }
+  header.top .icon-btn{ width:38px; height:38px; font-size:.9rem; padding:0 }
+  header.top #pipBtn{ display:none }
+}

@@ -1,14 +1,14 @@
 /* one top bar for every site: logo on one side, the menu in the middle, light/dark and language on the other side.
    It mirrors the site's own menu and buttons, so every link and button keeps doing exactly what it did before. */
 (function () {
-  const C = {"name": ["Pomodoro", ""], "logo": "logo.svg", "items": ".sk-nav a", "lang": "#langBtn", "theme": "#themeBtn", "extra": []};
+  const C = {"name": ["Pomodoro", ""], "logo": "logo.svg", "items": ".sk-nav a", "lang": "#langBtn", "theme": "#themeBtn", "extra": ["#zenBtn", "#settingsBtn"]};
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const EN = () => (document.documentElement.lang || '').toLowerCase().startsWith('en');
   const DARK = () => { const h = document.documentElement, b = document.body; return [h, b].some(e => e && (e.getAttribute('data-theme') === 'dark' || e.getAttribute('data-bs-theme') === 'dark' || /(^|\s)(dark|dark-mode|theme-dark)(\s|$)/.test(e.className))); };
   let bar, links, langB, themeB, srcs = [], raf = 0;
 
   function visible(el) { return !el.closest('[hidden]') && !el.hidden; }
-  function label(el) { const t = el.querySelector('.tn-t, b, span:not([aria-hidden])'); return ((t && !t.closest('[aria-hidden="true"]') ? t : el).textContent || '').replace(/\s+/g, ' ').trim(); }
+  function label(el) { const t = el.querySelector('.tn-t, b, span:not([aria-hidden])'); const base = t && !t.closest('[aria-hidden="true"]') ? t : el; const parts = []; const w = document.createTreeWalker(base, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { const s = n.textContent.trim(); if (s) parts.push(s); } return parts.join(' ').replace(/\s+/g, ' ').trim(); }
   function isOn(el) { return el.classList.contains('on') || el.classList.contains('active') || el.getAttribute('aria-current') === 'page' || el.getAttribute('aria-current') === 'location'; }
 
   function build() {

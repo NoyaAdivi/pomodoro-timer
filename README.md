@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="theme.css">Its own design</a>:</b> a tomato garden: tomato red, leaf green and cream, a tomato clock that fills, a sprout that grows each round and tea for the break.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">Its own design</a>:</b> a tomato garden: tomato red, leaf green and cream, a tomato clock that fills, a sprout that grows each round and tea for the break.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons. The draggable accessibility button wears the same soft pastels.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/pomodoro-timer/"><img src="https://img.shields.io/badge/Open_the_timer-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Open the timer"></a>
@@ -145,7 +145,7 @@ flowchart LR
   style C fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
 ```
 
-<p align="center"><sub>Every finished focus session is saved to your stats. All the times, the number of rounds and auto start can be changed in ⚙️ Settings.</sub></p>
+<p align="center"><sub>Every finished focus session is saved to your stats. All the times, the number of rounds and auto start can be changed in ⚙️ Settings, right next to the timer buttons.</sub></p>
 
 <a name="saved-in-your-browser"></a>
 <p align="center"><a href="#tech-stack"><img src="docs/readme/storage-en.svg" width="100%" alt="Saved in your browser"></a></p>

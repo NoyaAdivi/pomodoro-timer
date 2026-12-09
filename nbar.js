@@ -1,7 +1,7 @@
 /* one top bar for every site: logo on one side, the menu in the middle, light/dark and language on the other side.
    It mirrors the site's own menu and buttons, so every link and button keeps doing exactly what it did before. */
 (function () {
-  const C = {"name": ["Pomodoro", ""], "logo": "logo.svg", "items": ".sk-nav a", "lang": "#langBtn", "theme": "#themeBtn", "extra": ["#zenBtn", "#settingsBtn"]};
+  const C = {"name": ["Pomodoro", ""], "logo": "logo.svg", "items": ".sk-nav a", "lang": "#langBtn", "theme": "#themeBtn", "extra": []};
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const EN = () => (document.documentElement.lang || '').toLowerCase().startsWith('en');
   const DARK = () => { const h = document.documentElement, b = document.body; return [h, b].some(e => e && (e.getAttribute('data-theme') === 'dark' || e.getAttribute('data-bs-theme') === 'dark' || /(^|\s)(dark|dark-mode|theme-dark)(\s|$)/.test(e.className))); };

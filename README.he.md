@@ -6,7 +6,7 @@
 
 <p align="center"><a href="README.md"><img src="docs/readme/lang-en.svg" height="44" alt="English version"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="theme.css">עיצוב משלו</a>:</b> גינת עגבניות: אדום עגבנייה, ירוק עלים ושמנת, שעון עגבנייה שמתמלא, נבט שגדל בכל סבב ותה להפסקה.<br>התפריט נמצא באמצע הסרגל העליון ולא זז, ולידו כפתורים פשוטים לשפה ולמצב כהה.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">עיצוב משלו</a>:</b> גינת עגבניות: אדום עגבנייה, ירוק עלים ושמנת, שעון עגבנייה שמתמלא, נבט שגדל בכל סבב ותה להפסקה.<br>התפריט נמצא באמצע הסרגל העליון ולא זז, ולידו כפתורים פשוטים לשפה ולמצב כהה. גם כפתור הנגישות שאפשר להזיז צבוע באותם פסטלים רכים של האתר.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/pomodoro-timer/"><img src="https://img.shields.io/badge/לפתיחת_הטיימר-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="לפתיחת הטיימר"></a>
@@ -147,7 +147,7 @@ flowchart RL
   style C fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
 ```
 
-<p align="center"><sub>כל סבב פוקוס שמסתיים נשמר בסטטיסטיקה. את כל הזמנים, מספר הסבבים וההתחלה האוטומטית אפשר לשנות ב־⚙️ הגדרות.</sub></p>
+<p align="center"><sub>כל סבב פוקוס שמסתיים נשמר בסטטיסטיקה. את כל הזמנים, מספר הסבבים וההתחלה האוטומטית אפשר לשנות ב־⚙️ הגדרות, ליד כפתורי הטיימר.</sub></p>
 
 <a name="saved-in-your-browser"></a>
 <p align="center"><a href="#tech-stack"><img src="docs/readme/storage-he.svg" width="100%" alt="נשמר בדפדפן"></a></p>

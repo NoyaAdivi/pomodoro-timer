@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/pomodoro-timer?color=DAD5FF&labelColor=5548C8" alt="License"></a>
-  <a href="https://github.com/NoyaAdivi/pomodoro-timer/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/pomodoro-timer?color=FFD5C9&labelColor=A8483A" alt="Last commit"></a>
-  <a href="https://github.com/NoyaAdivi/pomodoro-timer/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/pomodoro-timer?color=D9F3E7&labelColor=1F7350" alt="Top language"></a>
-  <a href="https://github.com/NoyaAdivi/pomodoro-timer"><img src="https://img.shields.io/github/repo-size/NoyaAdivi/pomodoro-timer?color=FBD5E0&labelColor=A03A5C" alt="Repo size"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/pomodoro-timer?color=FFE0D8&labelColor=B4473A" alt="License"></a>
+  <a href="https://github.com/NoyaAdivi/pomodoro-timer/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/pomodoro-timer?color=FFE0D8&labelColor=B4473A" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/pomodoro-timer/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/pomodoro-timer?color=FFE0D8&labelColor=B4473A" alt="Top language"></a>
+  <a href="https://github.com/NoyaAdivi/pomodoro-timer"><img src="https://img.shields.io/github/repo-size/NoyaAdivi/pomodoro-timer?color=FFE0D8&labelColor=B4473A" alt="Repo size"></a>
 </p>
 
 <h3 align="center">Focus. Rest. Repeat. A study timer that is actually fun to look at.</h3>
@@ -140,9 +140,9 @@ flowchart LR
   B --> A
   A -->|round 4| C([🌿 Long break<br/>15 min])
   C -->|a new cycle starts| A
-  style A fill:#FFE6DE,stroke:#E36E57,color:#2C2668
-  style B fill:#D9F3E7,stroke:#1F7350,color:#1F4D38
-  style C fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
+  style A fill:#FFE6DE,stroke:#E0614B,color:#2C2668
+  style B fill:#E6F6E5,stroke:#1F7350,color:#1F4D38
+  style C fill:#FFF4DE,stroke:#4E9A5E,color:#2C2668
 ```
 
 <p align="center"><sub>Every finished focus session is saved to your stats. All the times, the number of rounds and auto start can be changed in ⚙️ Settings, right next to the timer buttons.</sub></p>

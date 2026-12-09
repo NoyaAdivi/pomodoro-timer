@@ -15,10 +15,10 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/pomodoro-timer?color=DAD5FF&labelColor=5548C8" alt="רישיון"></a>
-  <a href="https://github.com/NoyaAdivi/pomodoro-timer/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/pomodoro-timer?color=FFD5C9&labelColor=A8483A" alt="עדכון אחרון"></a>
-  <a href="https://github.com/NoyaAdivi/pomodoro-timer/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/pomodoro-timer?color=D9F3E7&labelColor=1F7350" alt="שפה עיקרית"></a>
-  <a href="https://github.com/NoyaAdivi/pomodoro-timer"><img src="https://img.shields.io/github/repo-size/NoyaAdivi/pomodoro-timer?color=FBD5E0&labelColor=A03A5C" alt="גודל המאגר"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/pomodoro-timer?color=FFE0D8&labelColor=B4473A" alt="רישיון"></a>
+  <a href="https://github.com/NoyaAdivi/pomodoro-timer/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/pomodoro-timer?color=FFE0D8&labelColor=B4473A" alt="עדכון אחרון"></a>
+  <a href="https://github.com/NoyaAdivi/pomodoro-timer/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/pomodoro-timer?color=FFE0D8&labelColor=B4473A" alt="שפה עיקרית"></a>
+  <a href="https://github.com/NoyaAdivi/pomodoro-timer"><img src="https://img.shields.io/github/repo-size/NoyaAdivi/pomodoro-timer?color=FFE0D8&labelColor=B4473A" alt="גודל המאגר"></a>
 </p>
 
 <h3 align="center">להתרכז. לנוח. לחזור על זה. טיימר ללמידה שבאמת כיף להסתכל עליו.</h3>
@@ -142,9 +142,9 @@ flowchart RL
   B --> A
   A -->|סבב 4| C([🌿 הפסקה ארוכה<br/>15 דקות])
   C -->|מתחיל סבב חדש| A
-  style A fill:#FFE6DE,stroke:#E36E57,color:#2C2668
-  style B fill:#D9F3E7,stroke:#1F7350,color:#1F4D38
-  style C fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
+  style A fill:#FFE6DE,stroke:#E0614B,color:#2C2668
+  style B fill:#E6F6E5,stroke:#1F7350,color:#1F4D38
+  style C fill:#FFF4DE,stroke:#4E9A5E,color:#2C2668
 ```
 
 <p align="center"><sub>כל סבב פוקוס שמסתיים נשמר בסטטיסטיקה. את כל הזמנים, מספר הסבבים וההתחלה האוטומטית אפשר לשנות ב־⚙️ הגדרות, ליד כפתורי הטיימר.</sub></p>

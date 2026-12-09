@@ -107,3 +107,7 @@ html[data-theme="dark"] #statsCard div.stabs button.stab{color:rgb(142,135,211)!
 html[data-theme="dark"] #weekChart div.bar.today span{color:rgb(219,112,97)!important}
 #startBtn.ctrl.main,.add-btn{background:#F8BCB0!important;color:#5A2419!important;box-shadow:0 10px 22px rgba(217,83,63,.18)!important}
 html[data-theme="dark"] #startBtn.ctrl.main,html[data-theme="dark"] .add-btn{background:#F2A99B!important;color:#3B1710!important}
+
+/* polish 2 */
+html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#B4473A!important}
+.to-top,.na-top{background:#FFE0D8!important;color:#B4473A!important;border-color:transparent!important}

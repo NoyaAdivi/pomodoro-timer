@@ -585,7 +585,7 @@
   $('langBtn').addEventListener('click', () => { S.lang = S.lang === 'he' ? 'en' : 'he'; save(); applyLang(); });
   $('themeBtn').addEventListener('click', () => { S.theme = S.theme === 'dark' ? 'light' : 'dark'; save(); applyTheme(); favLast = -1; paintTime(); });
   document.addEventListener('keydown', (e) => {
-    if (e.target.closest('input, textarea, dialog, [contenteditable="true"]') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.target.closest && e.target.closest('input, textarea, dialog, [contenteditable="true"]') || e.ctrlKey || e.metaKey || e.altKey) return;
     const k = e.key.toLowerCase();
     if (e.code === 'Space') { e.preventDefault(); toggle(); }
     else if (k === 'r') reset();

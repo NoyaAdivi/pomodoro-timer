@@ -111,3 +111,4 @@ html[data-theme="dark"] #startBtn.ctrl.main,html[data-theme="dark"] .add-btn{bac
 /* polish 2 */
 html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#B4473A!important}
 .to-top,.na-top{background:#FFE0D8!important;color:#B4473A!important;border-color:transparent!important}
+#faq .na-head h2{ justify-content:center }

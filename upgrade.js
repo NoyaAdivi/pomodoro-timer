@@ -130,7 +130,6 @@
     document.querySelectorAll('[data-up]').forEach((n) => { n.textContent = t(n.dataset.up); });
     renderHeat(S); renderAch(S);
     L[he() ? 'he' : 'en'].tabs.forEach((x, i) => { tabBar.children[i + 1].textContent = x; });
-    up.title = t('top'); up.setAttribute('aria-label', t('top'));
     showTab(cur);
     if (pipBtn) { pipBtn.title = t('pip'); pipBtn.setAttribute('aria-label', t('pip')); }
   }
@@ -226,13 +225,6 @@
   }
   tabBar.addEventListener('click', (e) => { const b = e.target.closest('.stab'); if (b) showTab(+b.dataset.i, true); });
   addEventListener('resize', movePill);
-
-  /* ---------- back to top ---------- */
-  const up = document.createElement('button');
-  up.className = 'to-top'; up.type = 'button'; up.textContent = '↑';
-  up.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
-  document.body.appendChild(up);
-  addEventListener('scroll', () => up.classList.toggle('show', scrollY > 300), { passive: true });
 
   /* ---------- colour wave when the mode changes ---------- */
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

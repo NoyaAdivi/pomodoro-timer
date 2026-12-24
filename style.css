@@ -421,10 +421,7 @@ html[data-theme="dark"] .stab.on { color: #2C2668; }
 @keyframes panelIn { from { opacity: 0; transform: translateY(10px); } }
 .spanel > .week-title:first-child { margin-top: 0; }
 
-.to-top { position: fixed; bottom: 22px; inset-inline-end: 22px; z-index: 30; width: 48px; height: 48px; border: 0; border-radius: 50%; font-size: 1.3rem; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--a), #6F60F0); box-shadow: 0 10px 24px rgba(111, 96, 240, .3); opacity: 0; transform: translateY(20px) scale(.8); pointer-events: none; transition: opacity .3s, transform .35s cubic-bezier(.3, 1.4, .5, 1); }
-.to-top.show { opacity: 1; transform: none; pointer-events: auto; }
-.to-top:hover { transform: translateY(-4px); }
-html.zen .to-top { display: none; }
+html.zen .na-top { display: none; }
 
 .wash { position: fixed; inset: 0; z-index: 0; pointer-events: none; background: var(--soft); opacity: .7; clip-path: circle(0 at var(--x) var(--y)); animation: wash 1.2s cubic-bezier(.3, .7, .3, 1) forwards; }
 @keyframes wash { 70% { opacity: .5; } to { clip-path: circle(150vmax at var(--x) var(--y)); opacity: 0; } }

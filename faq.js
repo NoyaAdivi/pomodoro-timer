@@ -27,6 +27,7 @@ window.NOYA_FAQ = {
   }
  ],
  "items": [
+  {"t": "stats", "he": ["מה זה \"הגינה שלי\"?", "כל סבב פוקוס שסיימתם שותל משהו: בבוקר חמנייה, בצהריים עגבנייה, בערב צבעוני ובלילה פטרייה. שלושה ימים ברצף מביאים פרפר, והגעה ליעד היומי מוציאה קשת בענן."], "en": ["What is \"My garden\"?", "Every focus round you finish plants something: a sunflower in the morning, a tomato at noon, a tulip in the evening and a mushroom at night. Three days in a row bring a butterfly, and reaching the daily goal brings out a rainbow."]},
   {
    "t": "method",
    "he": [

@@ -28,6 +28,9 @@
   הכל נשמר ב־<b>localStorage</b>, כך שרענון של הדף אף פעם לא מוחק את הטיימר, המשימות או הרצף שלכם.
 </p>
 
+<!-- new -->
+<p align="center"><a href="https://noyaadivi.github.io/pomodoro-timer/"><b>✨ חדש:</b></a> 🌻 גינה שצומחת מכל סבב פוקוס · 🦋 פרפר על רצף של 3 ימים · 🌈 קשת כשמגיעים ליעד</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><a href="#how-a-cycle-works"><b>🍅 25 · 5 · 15</b></a><br><sub>פוקוס, הפסקה קצרה וארוכה</sub></td>

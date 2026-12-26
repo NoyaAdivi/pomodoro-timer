@@ -26,6 +26,9 @@
   Everything is saved in <b>localStorage</b>, so a refresh never loses your timer, your tasks or your streak.
 </p>
 
+<!-- new -->
+<p align="center"><a href="https://noyaadivi.github.io/pomodoro-timer/"><b>✨ New:</b></a> 🌻 A garden that grows with every focus round · 🦋 A butterfly for a 3 day streak · 🌈 A rainbow at the daily goal</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><a href="#how-a-cycle-works"><b>🍅 25 · 5 · 15</b></a><br><sub>focus, short and long break</sub></td>
